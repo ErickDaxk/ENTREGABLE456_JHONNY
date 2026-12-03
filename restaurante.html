@@ -4,12 +4,90 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=k, initial-scale=1.0">
     <title>Apetito Cantabro</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  
     <header>
     <h1>Apetito Cantabro</h1>
     <p>Crea tu plato</p>
   </header>
 
+  <main class="container">
+
+    <section class="panel">
+
+      <h2>¿Que elijiras ahora ?</h2>
+
+      <div class="category">
+        <h3>1. Elige tu plato</h3>
+        <div class="options">
+
+          <button type="button" class="option platos" id="gryffindor">
+            <img src="img/comida1.png" alt="comida1">
+            <span>Comida1</span>
+            <span>precio: 20.00 €</span>
+          </button>
+
+        </div>
+      </div>
+
+      <div class="category">
+        <h3>2. Postre</h3>
+
+        <div class="options">
+
+          <button type="button" class="option postres" id="postre1">
+            <img src="img/postre1.png" alt="postre1">
+            <span>Postre1</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="category">
+        <h3>3.Bebidas</h3>
+
+        <div class="options">
+
+          <button type="button" class="option bebidas" id="bebida1">
+            <img src="img/bebida1.png" alt="bebida1">
+            <span>Bebida1</span>
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+
+    
+<aside class="panel profile">
+      <h2>Ficha de tu menú</h2>
+
+      <div class="profile-item">
+        <h3>Plato</h3>
+        <img id="result-house-image" hidden alt="">
+        <p id="result-house">Sin seleccionar</p>
+      </div>
+
+      <div class="profile-item">
+        <h3>Postre</h3>
+        <img id="result-wand-image" hidden alt="">
+        <p id="result-wand">Sin seleccionar</p>
+      </div>
+
+      <div class="profile-item">
+        <h3>Bebida</h3>
+        <img id="result-animal-image" hidden alt="">
+        <p id="result-animal">Sin seleccionar</p>
+      </div>
+
+      <button type="button" id="create-button" class="main-button">
+        Crear mi menú multisabor
+      </button>
+      <p id="message" role="status"></p>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
